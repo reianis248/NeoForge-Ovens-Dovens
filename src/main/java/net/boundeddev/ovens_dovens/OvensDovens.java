@@ -1,7 +1,7 @@
 package net.boundeddev.ovens_dovens;
 
-import net.boundeddev.ovens_dovens.common.block.FruitBlocks;
-import net.boundeddev.ovens_dovens.common.block.registries.blockentity.DovensBlockEntities;
+import net.boundeddev.ovens_dovens.common.block.FoodBlocks;
+import net.boundeddev.ovens_dovens.common.block.registries.cooking.CookingBlocks;
 import net.boundeddev.ovens_dovens.common.item.registries.CutFruits;
 import net.boundeddev.ovens_dovens.common.item.registries.DovenDishes;
 import net.boundeddev.ovens_dovens.common.item.registries.DovenCookingTools;
@@ -49,15 +49,14 @@ public class OvensDovens {
 
 
         OvensDovensCreativeTabs.register(modEventBus);
+        DovensMenuTypes.register(modEventBus);
 
         CutFruits.register(modEventBus);
         DovenDishes.register(modEventBus);
         DovenCookingTools.register(modEventBus);
 
-        FruitBlocks.register(modEventBus);
-
-        DovensBlockEntities.register(modEventBus);
-        DovensMenuTypes.register(modEventBus);
+        FoodBlocks.register(modEventBus);
+        CookingBlocks.register(modEventBus);
     }
 
     private void commonSetup(FMLCommonSetupEvent event) {

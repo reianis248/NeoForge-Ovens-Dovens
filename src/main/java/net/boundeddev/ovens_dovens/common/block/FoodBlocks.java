@@ -12,22 +12,25 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 
 import java.util.function.Supplier;
 
-public class FruitBlocks {
-    public static final DeferredRegister.Blocks FRUITBLOCK = DeferredRegister.createBlocks(OvensDovens.MOD_ID);
+public class FoodBlocks {
+    public static final DeferredRegister.Blocks FOODBLOCK = DeferredRegister.createBlocks(OvensDovens.MOD_ID);
 
-    public static final DeferredBlock<Block> APPLE_BLOCK = registerBlock(
+    public static final DeferredBlock<Block> APPLE_BLOCK = registerFoodBlock(
             "apple_block",
             () -> new Block(BlockBehaviour.Properties.of()));
-    public static final DeferredBlock<Block> ORANGE_BLOCK = registerBlock(
+    public static final DeferredBlock<Block> ORANGE_BLOCK = registerFoodBlock(
             "orange_block",
             () -> new Block(BlockBehaviour.Properties.of()));
-    public static final DeferredBlock<Block> PLUM_BLOCK = registerBlock(
+    public static final DeferredBlock<Block> TOMATO_BLOCK = registerFoodBlock(
+            "tomato_block",
+            () -> new Block(BlockBehaviour.Properties.of()));
+    public static final DeferredBlock<Block> PLUM_BLOCK = registerFoodBlock(
             "plum_block",
             () -> new Block(BlockBehaviour.Properties.of()));
 
 
-    private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block) {
-        DeferredBlock<T> toReturn = FRUITBLOCK.register(name, block);
+    private static <T extends Block> DeferredBlock<T> registerFoodBlock(String name, Supplier<T> block) {
+        DeferredBlock<T> toReturn = FOODBLOCK.register(name, block);
         registerBlockItem(name, toReturn);
         return toReturn;
     }
@@ -37,6 +40,6 @@ public class FruitBlocks {
     }
 
     public static void register(IEventBus eventBus) {
-        FRUITBLOCK.register(eventBus);
+        FOODBLOCK.register(eventBus);
     }
 }

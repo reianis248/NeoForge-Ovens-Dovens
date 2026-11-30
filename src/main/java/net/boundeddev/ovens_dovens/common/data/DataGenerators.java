@@ -1,9 +1,10 @@
 package net.boundeddev.ovens_dovens.common.data;
 
 import net.boundeddev.ovens_dovens.OvensDovens;
-import net.boundeddev.ovens_dovens.common.data.providers.OvensDovensBlockTagProvider;
-import net.boundeddev.ovens_dovens.common.data.providers.OvensDovensItemModelProvider;
-import net.boundeddev.ovens_dovens.common.data.providers.OvensDovensItemTagProvider;
+import net.boundeddev.ovens_dovens.common.data.providers.DovensBlockTagProvider;
+import net.boundeddev.ovens_dovens.common.data.providers.DovensItemModelProvider;
+import net.boundeddev.ovens_dovens.common.data.providers.DovensItemTagProvider;
+import net.boundeddev.ovens_dovens.common.data.providers.lang.DovensEnglishLanguageProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.DataGenerator;
 import net.minecraft.data.PackOutput;
@@ -28,13 +29,13 @@ public class DataGenerators {
 //                List.of(new LootTableProvider.SubProviderEntry(OvensDovensBlockLootTableProvider::new, LootContextParamSets.BLOCK)), lookupProvider));
 //        generator.addProvider(event.includeServer(), new OvensDovensRecipeProvider(packOutput, lookupProvider));
 
-//        generator.addProvider(event.includeClient(), new OvensDovensEnglishLanguageProvider(packOutput, "en_us"));
+        generator.addProvider(event.includeClient(), new DovensEnglishLanguageProvider(packOutput, "en_us"));
 
-        BlockTagsProvider blockTagsProvider = new OvensDovensBlockTagProvider(packOutput, lookupProvider, existingFileHelper);
+        BlockTagsProvider blockTagsProvider = new DovensBlockTagProvider(packOutput, lookupProvider, existingFileHelper);
         generator.addProvider(event.includeServer(), blockTagsProvider);
-        generator.addProvider(event.includeServer(), new OvensDovensItemTagProvider(packOutput, lookupProvider, blockTagsProvider.contentsGetter(), existingFileHelper));
+        generator.addProvider(event.includeServer(), new DovensItemTagProvider(packOutput, lookupProvider, blockTagsProvider.contentsGetter(), existingFileHelper));
 
-        generator.addProvider(event.includeClient(), new OvensDovensItemModelProvider(packOutput, existingFileHelper));
+        generator.addProvider(event.includeClient(), new DovensItemModelProvider(packOutput, existingFileHelper));
 //        generator.addProvider(event.includeClient(), new OvensDovensBlockStateProvider(packOutput, existingFileHelper));
     }
 }

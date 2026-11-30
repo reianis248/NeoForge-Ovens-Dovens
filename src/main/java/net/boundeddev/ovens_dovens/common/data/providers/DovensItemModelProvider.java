@@ -1,15 +1,13 @@
 package net.boundeddev.ovens_dovens.common.data.providers;
 
 import net.boundeddev.ovens_dovens.OvensDovens;
-import net.boundeddev.ovens_dovens.common.item.registries.CutFruits;
-import net.boundeddev.ovens_dovens.common.item.registries.DovenCookingTools;
-import net.boundeddev.ovens_dovens.common.item.registries.DovenDishes;
+import net.boundeddev.ovens_dovens.common.item.registries.MiscItems;
 import net.minecraft.data.PackOutput;
 import net.neoforged.neoforge.client.model.generators.ItemModelProvider;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 
-public class OvensDovensItemModelProvider extends ItemModelProvider {
-    public OvensDovensItemModelProvider(PackOutput output, ExistingFileHelper existingFileHelper) {
+public class DovensItemModelProvider extends ItemModelProvider {
+    public DovensItemModelProvider(PackOutput output, ExistingFileHelper existingFileHelper) {
         super(output, OvensDovens.MOD_ID, existingFileHelper);
     }
 

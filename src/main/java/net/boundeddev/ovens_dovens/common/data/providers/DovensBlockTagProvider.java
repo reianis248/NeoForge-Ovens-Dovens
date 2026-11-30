@@ -11,8 +11,8 @@ import org.jetbrains.annotations.Nullable;
 
 import java.util.concurrent.CompletableFuture;
 
-public class OvensDovensBlockTagProvider extends BlockTagsProvider {
-    public OvensDovensBlockTagProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider, @Nullable ExistingFileHelper existingFileHelper) {
+public class DovensBlockTagProvider extends BlockTagsProvider {
+    public DovensBlockTagProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider, @Nullable ExistingFileHelper existingFileHelper) {
         super(output, lookupProvider, OvensDovens.MOD_ID, existingFileHelper);
     }
 

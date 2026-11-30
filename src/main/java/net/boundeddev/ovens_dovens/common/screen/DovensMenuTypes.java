@@ -14,8 +14,8 @@ public class DovensMenuTypes {
 
     // Register the Oven Menu type using IMenuTypeExtension for container syncing
     public static final DeferredHolder<MenuType<?>, MenuType<OvenMenu>> OVEN_MENU =
-            MENUS.register("oven_menu", () ->
-                    IMenuTypeExtension.create(OvenMenu::new));
+            MENUS.register("oven_menu",
+                    () -> IMenuTypeExtension.create((windowId, inv, data) -> new OvenMenu(windowId, inv)));
 
     public static void register(IEventBus eventBus) {
         MENUS.register(eventBus);

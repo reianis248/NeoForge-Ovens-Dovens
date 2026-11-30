@@ -2,6 +2,7 @@ package net.boundeddev.ovens_dovens.common.data.providers;
 
 import net.boundeddev.ovens_dovens.OvensDovens;
 import net.boundeddev.ovens_dovens.common.item.registries.DovenCookingTools;
+import net.boundeddev.ovens_dovens.common.item.registries.MiscItems;
 import net.boundeddev.ovens_dovens.core.util.OvensDovensTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
@@ -14,9 +15,9 @@ import org.jetbrains.annotations.Nullable;
 
 import java.util.concurrent.CompletableFuture;
 
-public class OvensDovensItemTagProvider extends ItemTagsProvider {
+public class DovensItemTagProvider extends ItemTagsProvider {
 
-    public OvensDovensItemTagProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider, CompletableFuture<TagLookup<Block>> blockTags, @Nullable ExistingFileHelper existingFileHelper) {
+    public DovensItemTagProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider, CompletableFuture<TagLookup<Block>> blockTags, @Nullable ExistingFileHelper existingFileHelper) {
         super(output, lookupProvider, blockTags, OvensDovens.MOD_ID, existingFileHelper);
     }
 
@@ -41,7 +42,7 @@ public class OvensDovensItemTagProvider extends ItemTagsProvider {
         copy(OvensDovensTags.Blocks.BASE_IRON, OvensDovensTags.Items.BASE_IRON);
 
         tag(OvensDovensTags.Items.BASE_COPPER)
-//                .add(Items.COPPER_NUGGET)
+                .add(MiscItems.COPPER_NUGGET.get())
                 .add(Items.COPPER_INGOT);
 
         tag(OvensDovensTags.Items.BASE_IRON)
