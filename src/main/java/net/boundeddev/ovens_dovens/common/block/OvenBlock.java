@@ -1,10 +1,9 @@
-package net.boundeddev.ovens_dovens.common.block.registries.cooking;
+package net.boundeddev.ovens_dovens.common.block;
 
-import net.boundeddev.ovens_dovens.common.block.registries.blockentity.DovensBlockEntities;
-import net.boundeddev.ovens_dovens.common.block.registries.blockentity.OvenBlockEntity;
+import net.boundeddev.ovens_dovens.common.block.blockentity.DovensBlockEntities;
+import net.boundeddev.ovens_dovens.common.block.blockentity.OvenBlockEntity;
 import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
-import net.minecraft.world.MenuProvider;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.AbstractFurnaceBlock;

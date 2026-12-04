@@ -1,4 +1,4 @@
-package net.boundeddev.ovens_dovens.common.block.registries.blockentity;
+package net.boundeddev.ovens_dovens.common.block.blockentity;
 
 import net.boundeddev.ovens_dovens.common.screen.OvenMenu;
 import net.minecraft.core.BlockPos;

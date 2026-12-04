@@ -4,6 +4,7 @@ import net.boundeddev.ovens_dovens.OvensDovens;
 import net.boundeddev.ovens_dovens.common.data.providers.DovensBlockTagProvider;
 import net.boundeddev.ovens_dovens.common.data.providers.DovensItemModelProvider;
 import net.boundeddev.ovens_dovens.common.data.providers.DovensItemTagProvider;
+import net.boundeddev.ovens_dovens.common.data.providers.OvensDovensBlockStateProvider;
 import net.boundeddev.ovens_dovens.common.data.providers.lang.DovensEnglishLanguageProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.DataGenerator;
@@ -36,6 +37,6 @@ public class DataGenerators {
         generator.addProvider(event.includeServer(), new DovensItemTagProvider(packOutput, lookupProvider, blockTagsProvider.contentsGetter(), existingFileHelper));
 
         generator.addProvider(event.includeClient(), new DovensItemModelProvider(packOutput, existingFileHelper));
-//        generator.addProvider(event.includeClient(), new OvensDovensBlockStateProvider(packOutput, existingFileHelper));
+        generator.addProvider(event.includeClient(), new OvensDovensBlockStateProvider(packOutput, existingFileHelper));
     }
 }

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "particle": "minecraft:block/oven_side",
+    "down": "ovens_dovens:block/oven_bottom",
+    "up": "ovens_dovens:block/oven_top",
+    "north": "ovens_dovens:block/oven",
+    "east": "ovens_dovens:block/oven_side",
+    "south": "ovens_dovens:block/oven_back",
+    "west": "ovens_dovens:block/oven_side"
+  }
+}

@@ -1,4 +1,4 @@
-package net.boundeddev.ovens_dovens.common.block;
+package net.boundeddev.ovens_dovens.common.block.registries;
 
 import net.boundeddev.ovens_dovens.OvensDovens;
 import net.boundeddev.ovens_dovens.common.item.registries.CutFruits;

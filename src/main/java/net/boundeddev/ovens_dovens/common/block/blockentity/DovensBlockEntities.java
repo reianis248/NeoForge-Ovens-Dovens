@@ -1,9 +1,8 @@
-package net.boundeddev.ovens_dovens.common.block.registries.blockentity;
+package net.boundeddev.ovens_dovens.common.block.blockentity;
 
 import net.boundeddev.ovens_dovens.OvensDovens;
-import net.boundeddev.ovens_dovens.common.block.registries.cooking.CookingBlocks;
+import net.boundeddev.ovens_dovens.common.block.registries.CookingBlocks;
 import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredHolder;

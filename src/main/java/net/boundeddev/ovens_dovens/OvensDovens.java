@@ -1,11 +1,16 @@
 package net.boundeddev.ovens_dovens;
 
-import net.boundeddev.ovens_dovens.common.block.FoodBlocks;
-import net.boundeddev.ovens_dovens.common.block.registries.cooking.CookingBlocks;
+import net.boundeddev.ovens_dovens.common.block.blockentity.DovensBlockEntities;
+import net.boundeddev.ovens_dovens.common.block.blockentity.OvenBlockEntity;
+import net.boundeddev.ovens_dovens.common.block.registries.CookingBlocks;
+import net.boundeddev.ovens_dovens.common.block.registries.FoodBlocks;
 import net.boundeddev.ovens_dovens.common.item.registries.CutFruits;
 import net.boundeddev.ovens_dovens.common.item.registries.DovenDishes;
 import net.boundeddev.ovens_dovens.common.item.registries.DovenCookingTools;
+import net.boundeddev.ovens_dovens.common.item.registries.MiscItems;
 import net.boundeddev.ovens_dovens.common.screen.DovensMenuTypes;
+import net.boundeddev.ovens_dovens.common.screen.OvenMenu;
+import net.boundeddev.ovens_dovens.common.screen.OvenScreen;
 import net.boundeddev.ovens_dovens.config.Config;
 import net.boundeddev.ovens_dovens.core.OvensDovensCreativeTabs;
 import org.slf4j.Logger;
@@ -50,10 +55,12 @@ public class OvensDovens {
 
         OvensDovensCreativeTabs.register(modEventBus);
         DovensMenuTypes.register(modEventBus);
+        DovensBlockEntities.register(modEventBus);
 
         CutFruits.register(modEventBus);
         DovenDishes.register(modEventBus);
         DovenCookingTools.register(modEventBus);
+        MiscItems.register(modEventBus);
 
         FoodBlocks.register(modEventBus);
         CookingBlocks.register(modEventBus);
